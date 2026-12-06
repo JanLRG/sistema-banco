@@ -29,7 +29,7 @@ La base de datos `src/banco.db` se crea automáticamente la primera vez que se e
 | Documento | Contenido |
 |---|---|
 | [Guía de instalación y ejecución](docs/guia_instalacion.md) | Instalar requisitos, obtener el proyecto y ejecutarlo desde cero. |
-| [Manual de usuario](docs/manual_usuario.md) | Cómo usar cada función de la ventana y qué significan los mensajes. |
+| [Manual de usuario](docs/Manual_de_Usuario.md) | Cómo usar cada función de la ventana y qué significan los mensajes. |
 | [Pruebas](docs/pruebas.md) | Casos mínimos con resultados esperados, obtenidos y evidencias. |
 
 ## Estructura del proyecto
