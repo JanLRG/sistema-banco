@@ -32,25 +32,6 @@ Titular de prueba: `Ana López`.
 | Retiro | $350.00 | $650.00 |
 | Retiro | $650.00 | $0.00 |
 
-## Capturas
-
-### 1. Apertura de cuenta
-![Apertura de cuenta](evidencias/01_apertura.png)
-
-### 2. Depósito de $1,000.00
-![Depósito](evidencias/02_deposito.png)
-
-### 3. Retiro de $350.00
-![Retiro](evidencias/03_retiro.png)
-
-### 4. Retiro rechazado por fondos insuficientes
-![Retiro rechazado](evidencias/04_retiro_rechazado.png)
-
-### 5. Depósito rechazado por importe inválido
-![Importe inválido](evidencias/05_importe_invalido.png)
-
-### 6. Persistencia tras reiniciar
-![Persistencia](evidencias/06_persistencia.png)
 
 ### 7. Retiro del saldo total
-![Saldo en cero](evidencias/07_saldo_cero.png)
+![Saldo en cero](evidencias/07_saldo_cero.pn
