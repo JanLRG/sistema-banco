@@ -2,10 +2,10 @@
 
 | Dato | Valor |
 |---|---|
-| Estudiante | |
+| Estudiante | Jan Lorenzo Ramírez Guerrero |
 | Fecha de ejecución | 05/12/2026 |
-| Sistema operativo | |
-| Versión de Python | |
+| Sistema operativo | Windows 11 Home |
+| Versión de Python | 3.14 |
 | Archivo probado | `src/Banco.py` |
 
 > Datos ficticios. Las pruebas se ejecutaron con `python src/Banco.py`, partiendo de una base de datos vacía. Las capturas están en `docs/evidencias/`.
