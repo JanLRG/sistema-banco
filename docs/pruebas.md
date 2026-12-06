@@ -31,7 +31,3 @@ Titular de prueba: `Ana López`.
 | Depósito | $1,000.00 | $1,000.00 |
 | Retiro | $350.00 | $650.00 |
 | Retiro | $650.00 | $0.00 |
-
-
-### 7. Retiro del saldo total
-![Saldo en cero](evidencias/07_saldo_cero.pn
