@@ -2,9 +2,9 @@
 
 | Dato | Valor |
 |---|---|
-| Estudiante | |
+| Estudiante | Jan Lorenzo Ramírez Guerrero |
 | Fecha de ejecución | 05/12/2026 |
-| Sistema operativo | |
+| Sistema operativo | Windows 11 Home |
 | Versión de Python | 3.14|
 | Archivo probado | `src/Banco.py` |
 
