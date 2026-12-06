@@ -1,6 +1,6 @@
 # Guía de Instalación y Ejecución — Sistema Bancario de Escritorio
 
-Esta guía te lleva desde cero hasta la aplicación funcionando. Para aprender a usarla, consulta el [manual de usuario](manual_usuario.md).
+Esta guía te lleva desde cero hasta la aplicación funcionando. Para aprender a usarla, consulta el [manual de usuario](Manual_de_Usuario.md).
 
 ## Requisitos previos
 
