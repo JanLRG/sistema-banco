@@ -7,7 +7,7 @@ Esta aplicación de escritorio permite administrar cuentas bancarias ficticias d
 Para instalar los requisitos y ejecutar la aplicación desde cero, consulta la [guía de instalación](guia_instalacion.md). Una vez instalada, se inicia desde la raíz del proyecto con:
 
 ```bash
-python src/banco_app.py
+python src/Banco.py
 ```
 
 > Todos los nombres, cuentas e importes de este manual son datos ficticios.
