@@ -69,6 +69,6 @@ Flujo de una operación: `BancoGUI` → `BancoService` → `DatabaseManager` →
 
 ## Autor
 
-- **Estudiante:**
+- **Estudiante:** Jan Lorenzo Ramírez Guerrero
 - **Materia:** Programación Orientada a Objetos
 - **Profesora:** M.E.R. Maira Selene Rios Gomez
